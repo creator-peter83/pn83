@@ -284,16 +284,6 @@ body {
   cursor: pointer;
 }
 
-.finder-powered {
-  position: fixed;
-  right: 24px;
-  bottom: 18px;
-  z-index: 20;
-  color: #000000;
-  font-size: 16px;
-  font-weight: 800;
-  line-height: 1.2;
-}
 
 
 .search-sparkle {
